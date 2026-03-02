@@ -12,3 +12,6 @@ Allow: /
 
 User-agent: *
 Allow: /
+
+# sitemap will be generated automatically
+Sitemap: /sitemap.xml
