@@ -1,0 +1,8 @@
+{
+  // Tailwind's plugin directives like @tailwind are not recognized by the
+  // built-in CSS language service; disable that diagnostic so the editor
+  // doesn't show a warning for every @tailwind/@apply/@layer rule.
+  "css.lint.unknownAtRules": "ignore",
+  "scss.lint.unknownAtRules": "ignore",
+  "less.lint.unknownAtRules": "ignore"
+}
